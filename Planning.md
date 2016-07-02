@@ -7,7 +7,7 @@
 
 > **[STATUS]**
 > * **STARTED** : 2016/06/25
-> * **ONGOING** : Plan for finishing : 2016/06/30
+> * **FINISHED** : 2016/07/01
 
 ### TO DO
 
@@ -19,6 +19,10 @@
 ## v. 0.01 : Import Didi's data 
 
 ### v. 0.01a : Basic one Didi xls
+
+> **[STATUS]**
+> **STARTED** 2016/07/02
+> **ONGOING** Expected finished : 2016/07/03
 
 #### TO DO
 
