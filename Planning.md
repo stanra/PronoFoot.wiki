@@ -21,8 +21,8 @@
 ### v. 0.01a : Basic one Didi xls
 
 > **[STATUS]**
-> **STARTED** 2016/07/02
-> **ONGOING** Expected finished : 2016/07/03
+> * **STARTED** 2016/07/02
+> * **FINISHED** 2016/07/03
 
 #### TO DO
 
@@ -34,6 +34,10 @@
           * function read_xls take filepath of an excel file as input and add the decided data into the database.
 
 ### v. 0.01b : All Didi xls
+
+> **[STATUS]**
+> * **STARTED** 2016/07/-3
+> * **ONGOING**
 
 #### TO DO
 
