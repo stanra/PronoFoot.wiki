@@ -14,6 +14,8 @@
 
 ## Misc
 
+* When reading didi, figure by myself the number of participants
+
 * Read all data from the api.football.org (+0.01)
 
 * Research about MongoDB good practices and tips to improve the database
