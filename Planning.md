@@ -49,12 +49,12 @@
 ### v. 0.01c :  Didi's complete xls
 > **[STATUS]**
 > * **STARTED** : 2016/07/03
-> * **ONGOING** : Expected to finish : 07/10/03
+> * **FINISHED** : 2016/07/03
 
 * Check the xls and figure out if there is any data in there that cannot be computed from what I have
 * If so, see where does it fit in the database model
 * write a function to specifically add this data or directly add it from the read_xls function
-* Edit Document so that we are able to edit documents from the database using Documents if needed
+* ~~Edit Document so that we are able to edit documents from the database using Documents if needed~~
 * [After] Complete the database data !
 
 ### Post-Work to 'do'
