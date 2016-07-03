@@ -37,7 +37,7 @@
 
 > **[STATUS]**
 > * **STARTED** 2016/07/-3
-> * **ONGOING**
+> * **FINISHED** 2016/07/03
 
 #### TO DO
 
@@ -47,6 +47,9 @@
 * [After] Add everything in the database
 
 ### v. 0.01c :  Didi's complete xls
+> **[STATUS]**
+> * **STARTED** : 2016/07/03
+> * **ONGOING** : Expected to finish : 07/10/03
 
 * Check the xls and figure out if there is any data in there that cannot be computed from what I have
 * If so, see where does it fit in the database model
